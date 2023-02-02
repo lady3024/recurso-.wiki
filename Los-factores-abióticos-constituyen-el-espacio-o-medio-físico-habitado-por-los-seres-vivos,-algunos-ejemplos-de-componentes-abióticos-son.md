@@ -1,5 +1,1 @@
-[wiki](htpss//recurso educativo.com)
-***
-
-
-***
+respuesta abierta
